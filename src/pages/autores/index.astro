@@ -43,10 +43,11 @@ const rows = authors
 	<section class="mx-auto max-w-7xl px-5 py-12 sm:px-8">
 		<div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
 			{
-				rows.map((author) => (
+				rows.map((author, index) => (
 					<a
 						href={`/autores/${author.slug}`}
-						class="group flex h-full flex-col rounded-sm border border-paper/10 bg-ink-900/50 p-6 transition hover:border-accent/35 hover:bg-ink-850"
+						class="group flex h-full flex-col rounded-sm border border-paper/10 bg-ink-900/50 p-6 transition hover:border-accent/35 hover:bg-ink-850 reveal"
+						style={`transition-delay: ${Math.min(index, 8) * 55}ms`}
 					>
 						<div class="flex items-center gap-4">
 							<span

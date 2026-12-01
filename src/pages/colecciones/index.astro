@@ -34,10 +34,11 @@ const rows = collections.map((collection) => {
 	<section class="mx-auto max-w-7xl px-5 py-12 sm:px-8">
 		<div class="grid gap-6 md:grid-cols-2">
 			{
-				rows.map((collection) => (
+				rows.map((collection, index) => (
 					<a
 						href={`/colecciones/${collection.slug}`}
-						class="group grid overflow-hidden rounded-sm border border-paper/10 bg-ink-900/50 transition hover:border-accent/35 hover:bg-ink-850 sm:grid-cols-[220px_1fr]"
+						class="group grid overflow-hidden rounded-sm border border-paper/10 bg-ink-900/50 transition hover:border-accent/35 hover:bg-ink-850 sm:grid-cols-[220px_1fr] reveal"
+						style={`transition-delay: ${Math.min(index, 6) * 60}ms`}
 					>
 						{collection.cover && (
 							<img

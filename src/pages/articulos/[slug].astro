@@ -43,7 +43,7 @@ const isPublished = article.status === 'published';
 			</a>
 		</nav>
 
-		<header class="mt-6 max-w-4xl">
+		<header class="mt-6 max-w-4xl reveal">
 			<p class="eyebrow" style={`color:${article.category.accent}`}>{article.category.name}</p>
 			<h1 class="mt-3 font-display text-4xl leading-[1.08] text-paper sm:text-5xl">
 				{article.title}
@@ -69,7 +69,7 @@ const isPublished = article.status === 'published';
 			</div>
 		</header>
 
-		<figure class="mt-9">
+		<figure class="mt-9 reveal" style="transition-delay:120ms">
 			<img
 				src={article.coverImage}
 				alt={`Portada de ${article.title}`}
@@ -80,11 +80,11 @@ const isPublished = article.status === 'published';
 		</figure>
 
 		<div class="mt-12 grid gap-12 lg:grid-cols-[minmax(0,1fr)_280px]">
-			<div class="prose-editorial max-w-2xl">
+			<div class="prose-editorial max-w-2xl reveal" style="transition-delay:200ms">
 				{article.content.map((paragraph) => <p>{paragraph}</p>)}
 			</div>
 
-			<aside class="lg:sticky lg:top-24 lg:self-start">
+			<aside class="lg:sticky lg:top-24 lg:self-start reveal" style="transition-delay:260ms">
 				<div class="rounded-sm border border-paper/10 bg-ink-900/50 p-5">
 					<h2 class="eyebrow text-muted/70">Ficha del artículo</h2>
 					<dl class="mt-4 space-y-3 text-sm">

@@ -24,8 +24,8 @@ const { articles, title = 'Seguir leyendo' } = Astro.props;
 				{articles.map((article, index) => (
 					<a
 						href={`/articulos/${article.slug}`}
-						class="group flex gap-4 rounded-sm border border-paper/10 bg-ink-900/40 p-3 transition hover:-translate-y-0.5 hover:border-accent/35 hover:bg-ink-850 animate-fade-up"
-						style={`animation-delay: ${Math.min(index, 6) * 60}ms`}
+						class="group flex gap-4 rounded-sm border border-paper/10 bg-ink-900/40 p-3 transition hover:-translate-y-0.5 hover:border-accent/35 hover:bg-ink-850 reveal"
+						style={`transition-delay: ${Math.min(index, 6) * 60}ms`}
 					>
 						<img
 							src={article.coverImage}
