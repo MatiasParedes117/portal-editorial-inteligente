@@ -1,0 +1,85 @@
+@import 'tailwindcss';
+
+@theme {
+	--font-display: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia,
+		serif;
+	--font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial,
+		sans-serif;
+
+	--color-ink-950: #0a0a0d;
+	--color-ink-900: #101014;
+	--color-ink-850: #14141a;
+	--color-ink-800: #1a1a21;
+	--color-ink-700: #26262f;
+	--color-paper: #ece9e1;
+	--color-muted: #9d9aa5;
+	--color-accent: #d8a24a;
+	--color-accent-soft: #f0c987;
+	--color-emerald-status: #6fbf95;
+	--color-amber-status: #e0b25c;
+	--color-slate-status: #9aa3b5;
+}
+
+@layer base {
+	html {
+		background-color: var(--color-ink-950);
+		color-scheme: dark;
+		scrollbar-color: var(--color-ink-700) var(--color-ink-950);
+	}
+
+	body {
+		background-image:
+			radial-gradient(1200px 600px at 85% -10%, rgba(216, 162, 74, 0.09), transparent 60%),
+			radial-gradient(900px 500px at 0% 0%, rgba(110, 140, 190, 0.07), transparent 55%);
+		background-repeat: no-repeat;
+	}
+
+	::selection {
+		background-color: var(--color-accent);
+		color: var(--color-ink-950);
+	}
+
+	a,
+	button,
+	input,
+	select {
+		outline-offset: 3px;
+	}
+
+	:focus-visible {
+		outline: 2px solid var(--color-accent);
+	}
+
+	[hidden] {
+		display: none !important;
+	}
+}
+
+@layer components {
+	.rule {
+		border-color: color-mix(in srgb, var(--color-paper) 12%, transparent);
+	}
+
+	.eyebrow {
+		font-size: 0.6875rem;
+		letter-spacing: 0.22em;
+		text-transform: uppercase;
+		font-weight: 600;
+	}
+
+	.prose-editorial p {
+		margin-bottom: 1.4em;
+		font-size: 1.075rem;
+		line-height: 1.85;
+		color: color-mix(in srgb, var(--color-paper) 82%, transparent);
+	}
+
+	.prose-editorial p:first-of-type::first-letter {
+		float: left;
+		font-family: var(--font-display);
+		font-size: 3.6rem;
+		line-height: 0.9;
+		padding: 0.1em 0.12em 0 0;
+		color: var(--color-accent);
+	}
+}

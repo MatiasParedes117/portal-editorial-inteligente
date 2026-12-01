@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Portada abstracta de El pan de la madrugada">
+	<defs>
+		<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+			<stop offset="0" stop-color="hsl(37 18% 9%)"/>
+			<stop offset="0.55" stop-color="hsl(49 16% 13%)"/>
+			<stop offset="1" stop-color="hsl(67 20% 7%)"/>
+		</linearGradient>
+		<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+			<stop offset="0" stop-color="hsl(37 65% 55%)" stop-opacity="0.55"/>
+			<stop offset="1" stop-color="hsl(37 65% 55%)" stop-opacity="0.02"/>
+		</radialGradient>
+		<filter id="grain">
+			<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+			<feColorMatrix type="saturate" values="0"/>
+			<feComponentTransfer><feFuncA type="linear" slope="0.06"/></feComponentTransfer>
+		</filter>
+	</defs>
+	<rect width="1200" height="800" fill="url(#bg)"/>
+	<path d="M-171.4911705814302 820 L88.5088294185698 820 L388.5088294185698 -20 L128.5088294185698 -20 Z" fill="hsl(77 55% 50%)" opacity="0.12684335427824406"/><path d="M5.050095180049539 820 L265.05009518004954 820 L565.0500951800495 -20 L305.05009518004954 -20 Z" fill="hsl(37 70% 62%)" opacity="0.10330712745897472"/><path d="M213.30598851665854 820 L473.30598851665854 820 L773.3059885166585 -20 L513.3059885166585 -20 Z" fill="hsl(77 55% 50%)" opacity="0.09576078010955826"/><path d="M388.0256331246346 820 L648.0256331246346 820 L948.0256331246346 -20 L688.0256331246346 -20 Z" fill="hsl(37 70% 62%)" opacity="0.10147231408162043"/><path d="M572.8252883907408 820 L832.8252883907408 820 L1132.8252883907408 -20 L872.8252883907408 -20 Z" fill="hsl(77 55% 50%)" opacity="0.10842530661029741"/><path d="M762.2600048501045 820 L1022.2600048501045 820 L1322.2600048501045 -20 L1062.2600048501045 -20 Z" fill="hsl(37 70% 62%)" opacity="0.09712120647542179"/><path d="M951.1862947512418 820 L1211.1862947512418 820 L1511.1862947512418 -20 L1251.1862947512418 -20 Z" fill="hsl(77 55% 50%)" opacity="0.1381086539127864"/><path d="M1160.1995395775884 820 L1420.1995395775884 820 L1720.1995395775884 -20 L1460.1995395775884 -20 Z" fill="hsl(37 70% 62%)" opacity="0.11337623638799414"/><path d="M1353.562309993431 820 L1613.562309993431 820 L1913.562309993431 -20 L1653.562309993431 -20 Z" fill="hsl(77 55% 50%)" opacity="0.10410093128215522"/>
+	<rect width="1200" height="800" filter="url(#grain)" opacity="0.7"/>
+	<rect x="18" y="18" width="1164" height="764" fill="none" stroke="white" stroke-width="1" opacity="0.06"/>
+</svg>

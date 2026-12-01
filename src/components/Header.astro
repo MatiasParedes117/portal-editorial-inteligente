@@ -1,0 +1,73 @@
+---
+const links = [
+	{ href: '/', label: 'Catálogo' },
+	{ href: '/colecciones', label: 'Colecciones' },
+	{ href: '/autores', label: 'Autores' },
+	{ href: '/archivo', label: 'Archivo' },
+];
+
+const path = Astro.url.pathname;
+const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
+---
+
+<header
+	transition:persist
+	class="sticky top-0 z-40 border-b border-paper/10 bg-ink-950/85 backdrop-blur-md"
+>
+	<div class="mx-auto flex max-w-7xl flex-col gap-3 px-5 py-4 sm:px-8 lg:flex-row lg:items-center lg:justify-between">
+		<a href="/" class="group flex items-baseline gap-3">
+			<span class="font-display text-2xl tracking-tight text-paper transition group-hover:text-accent">
+				Meridiano
+			</span>
+			<span class="eyebrow hidden text-muted/80 sm:inline">Revista del sur · Chile</span>
+		</a>
+
+		<nav aria-label="Secciones">
+			<ul class="flex flex-wrap items-center gap-1 text-sm text-muted">
+				{
+					links.map((link) => (
+						<li>
+							<a
+								href={link.href}
+								data-nav-link={link.href}
+								aria-current={isActive(link.href) ? 'page' : undefined}
+								class:list={[
+									'relative inline-block whitespace-nowrap px-3 py-2 transition hover:text-paper',
+									isActive(link.href) && 'text-paper',
+								]}
+							>
+								{link.label}
+								<span
+									data-nav-underline
+									aria-hidden="true"
+									class:list={[
+										'absolute inset-x-3 -bottom-[17px] h-px bg-accent lg:-bottom-[21px]',
+										!isActive(link.href) && 'hidden',
+									]}
+								/>
+							</a>
+						</li>
+					))
+				}
+			</ul>
+		</nav>
+	</div>
+</header>
+
+<script>
+	const syncNav = () => {
+		const path = location.pathname;
+		document.querySelectorAll<HTMLElement>('[data-nav-link]').forEach((link) => {
+			const href = link.dataset.navLink ?? '/';
+			const active = href === '/' ? path === '/' : path.startsWith(href);
+			link.classList.toggle('text-paper', active);
+			if (active) link.setAttribute('aria-current', 'page');
+			else link.removeAttribute('aria-current');
+			const underline = link.querySelector<HTMLElement>('[data-nav-underline]');
+			if (underline) underline.hidden = !active;
+		});
+	};
+
+	syncNav();
+	document.addEventListener('astro:page-load', syncNav);
+</script>

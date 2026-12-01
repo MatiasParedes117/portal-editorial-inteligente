@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Portada abstracta de La escuela de mar">
+	<defs>
+		<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+			<stop offset="0" stop-color="hsl(114 18% 9%)"/>
+			<stop offset="0.55" stop-color="hsl(126 16% 13%)"/>
+			<stop offset="1" stop-color="hsl(144 20% 7%)"/>
+		</linearGradient>
+		<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+			<stop offset="0" stop-color="hsl(114 65% 55%)" stop-opacity="0.55"/>
+			<stop offset="1" stop-color="hsl(114 65% 55%)" stop-opacity="0.02"/>
+		</radialGradient>
+		<filter id="grain">
+			<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+			<feColorMatrix type="saturate" values="0"/>
+			<feComponentTransfer><feFuncA type="linear" slope="0.06"/></feComponentTransfer>
+		</filter>
+	</defs>
+	<rect width="1200" height="800" fill="url(#bg)"/>
+	
+	<path d="M630.1361586397979 700 L630.1361586397979 269.0892145165708 A129.86384136020206 129.86384136020206 0 0 1 889.8638413602021 269.0892145165708 L889.8638413602021 700 Z" fill="url(#glow)" opacity="0.85"/>
+	<path d="M630.1361586397979 700 L630.1361586397979 269.0892145165708 A129.86384136020206 129.86384136020206 0 0 1 889.8638413602021 269.0892145165708 L889.8638413602021 700" fill="none" stroke="hsl(114 70% 62%)" stroke-width="1.5" opacity="0.6"/>
+	<line x1="120" y1="700" x2="1080" y2="700" stroke="white" stroke-width="1" opacity="0.22"/>
+	<rect width="1200" height="800" filter="url(#grain)" opacity="0.7"/>
+	<rect x="18" y="18" width="1164" height="764" fill="none" stroke="white" stroke-width="1" opacity="0.06"/>
+</svg>

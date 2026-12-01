@@ -1,0 +1,104 @@
+---
+import SearchBar from './SearchBar.astro';
+import type { Author, Category, Tag } from '../lib/types';
+
+interface Props {
+	authors: Author[];
+	categories: Category[];
+	tags: Tag[];
+	action: string;
+	showStatus?: boolean;
+}
+
+const { authors, categories, tags, action, showStatus = false } = Astro.props;
+
+const fieldClass =
+	'mt-2 w-full rounded-sm border border-paper/15 bg-ink-900 px-3 py-2.5 text-sm text-paper transition focus:border-accent/60 focus:outline-none';
+---
+
+<form
+	method="get"
+	action={action}
+	data-filter-form
+	class="rounded-sm border border-paper/10 bg-ink-900/50 p-5"
+>
+	<div>
+		<h2 class="eyebrow text-paper/80">Buscar y filtrar</h2>
+		<p class="mt-1 text-[0.68rem] text-muted/60">Los criterios se combinan entre sí.</p>
+	</div>
+
+	<div class="mt-5 space-y-4">
+		<SearchBar />
+
+		<label class="block">
+			<span class="eyebrow text-muted">Autor</span>
+			<select name="autor" class={fieldClass}>
+				<option value="">Todos los autores</option>
+				{authors.map((author) => <option value={author.id}>{author.name}</option>)}
+			</select>
+		</label>
+
+		<label class="block">
+			<span class="eyebrow text-muted">Categoría</span>
+			<select name="categoria" class={fieldClass}>
+				<option value="">Todas las categorías</option>
+				{categories.map((category) => <option value={category.id}>{category.name}</option>)}
+			</select>
+		</label>
+
+		{showStatus && (
+			<label class="block">
+				<span class="eyebrow text-muted">Estado de publicación</span>
+				<select name="estado" class={fieldClass}>
+					<option value="all">Borradores y archivados</option>
+					<option value="draft">Solo borradores</option>
+					<option value="archived">Solo archivados</option>
+				</select>
+			</label>
+		)}
+
+		<fieldset>
+			<legend class="eyebrow text-muted">Etiquetas</legend>
+			<p class="mt-1 text-[0.68rem] leading-relaxed text-muted/50">
+				Se exigen todas las etiquetas marcadas.
+			</p>
+			<div class="mt-2 grid max-h-48 grid-cols-2 gap-1 overflow-y-auto pr-1">
+				{
+					tags.map((tag) => (
+						<label class="flex cursor-pointer items-center gap-2 rounded-sm border border-transparent px-2 py-1.5 text-xs text-muted transition hover:border-paper/10 hover:text-paper has-[:checked]:border-accent/40 has-[:checked]:bg-accent/10 has-[:checked]:text-accent">
+							<input
+								type="checkbox"
+								name="etiqueta"
+								value={tag.id}
+								class="size-3.5 shrink-0 accent-[var(--color-accent)]"
+							/>
+							{tag.name}
+						</label>
+					))
+				}
+			</div>
+		</fieldset>
+	</div>
+
+	<div class="mt-6 flex flex-wrap items-center gap-2 border-t border-paper/10 pt-4">
+		<button
+			type="submit"
+			class="rounded-sm bg-accent px-4 py-2 text-sm font-semibold text-ink-950 transition hover:bg-accent-soft"
+		>
+			Aplicar filtros
+		</button>
+		<button
+			type="button"
+			data-reset-filters
+			class="rounded-sm border border-paper/15 px-4 py-2 text-sm text-muted transition hover:border-paper/30 hover:text-paper"
+		>
+			Limpiar
+		</button>
+	</div>
+
+	<noscript>
+		<p class="mt-4 text-xs leading-relaxed text-amber-status">
+			Active JavaScript para filtrar el catálogo sin recargar la página.
+		</p>
+	</noscript>
+</form>

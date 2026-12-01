@@ -1,0 +1,70 @@
+---
+import StatusBadge from './StatusBadge.astro';
+import { formatDate } from '../lib/format';
+import type { ResolvedArticle } from '../lib/types';
+
+interface Props {
+	article: ResolvedArticle;
+}
+
+const { article } = Astro.props;
+const href = `/articulos/${article.slug}`;
+---
+
+<article
+	class="group relative flex flex-col overflow-hidden rounded-sm border border-paper/10 bg-ink-900/60 transition duration-300 hover:border-accent/35 hover:bg-ink-850"
+	data-article-card
+	data-status={article.status}
+	data-author={article.authorId}
+	data-category={article.categoryId}
+	data-tags={article.tagIds.join(',')}
+	data-title={article.title}
+	data-description={article.description}
+>
+	<a href={href} tabindex="-1" aria-hidden="true" class="block overflow-hidden">
+		<img
+			src={article.coverImage}
+			alt=""
+			width="1200"
+			height="800"
+			loading="lazy"
+			decoding="async"
+			class="aspect-[3/2] w-full object-cover transition duration-700 group-hover:scale-[1.03]"
+		/>
+	</a>
+
+	<div class="flex flex-1 flex-col gap-3 p-5">
+		<div class="flex items-center justify-between gap-2">
+			<a
+				href={`/?categoria=${article.categoryId}`}
+				class="eyebrow transition hover:brightness-125"
+				style={`color:${article.category.accent}`}
+			>
+				{article.category.name}
+			</a>
+			{article.status !== 'published' && <StatusBadge status={article.status} />}
+		</div>
+
+		<h3 class="font-display text-xl leading-snug text-paper">
+			<a href={href} class="transition hover:text-accent-soft">{article.title}</a>
+		</h3>
+
+		<p class="line-clamp-3 text-sm leading-relaxed text-muted">{article.description}</p>
+
+		<div class="mt-auto flex flex-wrap items-center gap-x-2 gap-y-1 border-t border-paper/10 pt-3 text-xs text-muted/80">
+			<span>{article.author.name}</span>
+			<span aria-hidden="true">·</span>
+			<time datetime={article.publishedAt ?? article.createdAt}>
+				{formatDate(article.publishedAt ?? article.createdAt)}
+			</time>
+			{article.collection && (
+				<>
+					<span aria-hidden="true">·</span>
+					<a href={`/colecciones/${article.collection.slug}`} class="transition hover:text-accent">
+						{article.collection.title}
+					</a>
+				</>
+			)}
+		</div>
+	</div>
+</article>

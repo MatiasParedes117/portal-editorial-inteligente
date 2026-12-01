@@ -1,0 +1,37 @@
+[
+	{
+		"id": "col-01",
+		"slug": "oficios-del-sur",
+		"title": "Oficios del sur",
+		"description": "Cuatro reportajes sobre trabajos que se aprenden con las manos y se transmiten en voz baja: el telar, el pan, la madera y la sal.",
+		"curatorId": "aut-05"
+	},
+	{
+		"id": "col-02",
+		"slug": "frontera-azul",
+		"title": "Frontera azul",
+		"description": "Un recorrido por la costa de Los Lagos: mareas, faros, algas y las personas que dependen del mar para vivir.",
+		"curatorId": "aut-03"
+	},
+	{
+		"id": "col-03",
+		"slug": "memoria-industrial",
+		"title": "Memoria industrial",
+		"description": "Vapores, planos y carbón. Una serie sobre lo que queda de la industria en las ciudades del sur cuando las máquinas se apagan.",
+		"curatorId": "aut-04"
+	},
+	{
+		"id": "col-04",
+		"slug": "voces-del-archipielago",
+		"title": "Voces del archipiélago",
+		"description": "Radio, escuela, música y poesía en las islas: la cultura como infraestructura para no quedar aislado.",
+		"curatorId": "aut-01"
+	},
+	{
+		"id": "col-05",
+		"slug": "laboratorio-austral",
+		"title": "Laboratorio austral",
+		"description": "Sensores, turberas y diseño de bajo costo: la innovación que se hace con pocos recursos y mucha observación.",
+		"curatorId": "aut-02"
+	}
+]

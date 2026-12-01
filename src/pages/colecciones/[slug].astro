@@ -1,0 +1,78 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import ArticleGrid from '../../components/ArticleGrid.astro';
+import {
+	authors,
+	collectionBySlug,
+	collections,
+	publishedByCollection,
+	resolveArticle,
+} from '../../lib/articles';
+import { formatCount } from '../../lib/format';
+
+export function getStaticPaths() {
+	return collections.map((collection) => ({ params: { slug: collection.slug } }));
+}
+
+const collection = collectionBySlug.get(Astro.params.slug ?? '');
+if (!collection) throw new Error(`Colección inexistente: ${Astro.params.slug}`);
+
+const curator = authors.find((author) => author.id === collection.curatorId);
+const items = publishedByCollection(collection.id).map(resolveArticle);
+const cover = items[0]?.coverImage;
+---
+
+<MainLayout title={collection.title} description={collection.description}>
+	<section class="border-b border-paper/10">
+		<div class="mx-auto max-w-7xl px-5 pb-12 pt-10 sm:px-8">
+			<nav aria-label="Ruta de navegación" class="text-xs text-muted">
+				<a href="/colecciones" class="transition hover:text-accent">Colecciones</a>
+			</nav>
+
+			<div class="mt-6 grid gap-8 lg:grid-cols-[1fr_360px] lg:items-center">
+				<div>
+					<p class="eyebrow text-accent">
+						{formatCount(items.length, 'artículo', 'artículos')}
+					</p>
+					<h1 class="mt-2 font-display text-4xl leading-[1.08] text-paper sm:text-5xl">
+						{collection.title}
+					</h1>
+					<p class="mt-4 max-w-2xl text-sm leading-relaxed text-muted">
+						{collection.description}
+					</p>
+					{
+						curator && (
+							<p class="mt-5 text-xs text-muted/70">
+								Curaduría de{' '}
+								<a href={`/autores/${curator.slug}`} class="text-paper hover:text-accent">
+									{curator.name}
+								</a>
+							</p>
+						)
+					}
+				</div>
+				{cover && (
+					<img
+						src={cover}
+						alt=""
+						width="1200"
+						height="800"
+						class="aspect-[3/2] w-full rounded-sm border border-paper/10 object-cover"
+					/>
+				)}
+			</div>
+		</div>
+	</section>
+
+	<section class="mx-auto max-w-7xl px-5 py-12 sm:px-8">
+		{
+			items.length > 0 ? (
+				<ArticleGrid articles={items} />
+			) : (
+				<p class="rounded-sm border border-dashed border-paper/15 px-6 py-12 text-center text-sm text-muted">
+					Esta colección todavía no tiene artículos publicados.
+				</p>
+			)
+		}
+	</section>
+</MainLayout>

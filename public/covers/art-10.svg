@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Portada abstracta de El vapor que no volvió">
+	<defs>
+		<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+			<stop offset="0" stop-color="hsl(24 18% 9%)"/>
+			<stop offset="0.55" stop-color="hsl(36 16% 13%)"/>
+			<stop offset="1" stop-color="hsl(54 20% 7%)"/>
+		</linearGradient>
+		<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+			<stop offset="0" stop-color="hsl(24 65% 55%)" stop-opacity="0.55"/>
+			<stop offset="1" stop-color="hsl(24 65% 55%)" stop-opacity="0.02"/>
+		</radialGradient>
+		<filter id="grain">
+			<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+			<feColorMatrix type="saturate" values="0"/>
+			<feComponentTransfer><feFuncA type="linear" slope="0.06"/></feComponentTransfer>
+		</filter>
+	</defs>
+	<rect width="1200" height="800" fill="url(#bg)"/>
+	<path d="M90 300 C 300 207.81115345656872, 520 392.1888465434313, 720 300 S 1020 207.81115345656872, 1120 300" fill="none" stroke="hsl(64 55% 50%)" stroke-width="1" opacity="0.5"/><path d="M90 410 C 300 355.74727492872626, 520 464.25272507127374, 720 410 S 1020 355.74727492872626, 1120 410" fill="none" stroke="hsl(24 70% 62%)" stroke-width="1.7" opacity="0.42"/><path d="M90 520 C 300 428.3731335075572, 520 611.6268664924428, 720 520 S 1020 428.3731335075572, 1120 520" fill="none" stroke="hsl(64 55% 50%)" stroke-width="2.4" opacity="0.33999999999999997"/><path d="M90 630 C 300 556.3400688022375, 520 703.6599311977625, 720 630 S 1020 556.3400688022375, 1120 630" fill="none" stroke="hsl(24 70% 62%)" stroke-width="3.0999999999999996" opacity="0.26"/>
+	<rect width="1200" height="800" filter="url(#grain)" opacity="0.7"/>
+	<rect x="18" y="18" width="1164" height="764" fill="none" stroke="white" stroke-width="1" opacity="0.06"/>
+</svg>

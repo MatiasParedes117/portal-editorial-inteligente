@@ -1,0 +1,58 @@
+[
+	{
+		"id": "aut-01",
+		"slug": "ana-morales",
+		"name": "Ana Morales",
+		"role": "Editora de cultura",
+		"bio": "Periodista cultural con veinte años cubriendo artes, oficios y vida de provincia. Dirige los cuadernos de entrevistas de Meridiano."
+	},
+	{
+		"id": "aut-02",
+		"slug": "sebastian-ried",
+		"name": "Sebastián Ried",
+		"role": "Periodista científico",
+		"bio": "Escribe sobre océano, clima y datos ambientales. Cree que la ciencia del sur merece párrafos largos y preguntas simples."
+	},
+	{
+		"id": "aut-03",
+		"slug": "camila-ojeda",
+		"name": "Camila Ojeda",
+		"role": "Fotógrafa y cronista",
+		"bio": "Trabaja con luz natural y cámaras viejas. Sus ensayos visuales retratan la costa chilota y los oficios que dependen de la marea."
+	},
+	{
+		"id": "aut-04",
+		"slug": "diego-araos",
+		"name": "Diego Araos",
+		"role": "Historiador",
+		"bio": "Investiga archivos industriales y memorias portuarias del sur de Chile. Enseña historia regional y colecciona mapas ferroviarios."
+	},
+	{
+		"id": "aut-05",
+		"slug": "valentina-llancapichun",
+		"name": "Valentina Llancapichún",
+		"role": "Poeta y ensayista",
+		"bio": "Autora de tres libros de poesía sobre agua, lengua y territorio. Colabora con talleres de escritura en escuelas rurales."
+	},
+	{
+		"id": "aut-06",
+		"slug": "martin-cardenas",
+		"name": "Martín Cárdenas",
+		"role": "Crítico de cine",
+		"bio": "Programador de cineclub y crítico. Escribe sobre películas que casi nadie vio y sobre las salas que las proyectaron."
+	},
+	{
+		"id": "aut-07",
+		"slug": "rocio-bahamonde",
+		"name": "Rocío Bahamonde",
+		"role": "Diseñadora y docente",
+		"bio": "Diseña con materiales locales y dicta talleres de fabricación sencilla. Le interesa la tecnología que se puede reparar."
+	},
+	{
+		"id": "aut-08",
+		"slug": "ignacio-vidal",
+		"name": "Ignacio Vidal",
+		"role": "Reportero de territorio",
+		"bio": "Recorre caletas, ramales y caminos secundarios buscando historias que no llegan a los titulares nacionales."
+	}
+]

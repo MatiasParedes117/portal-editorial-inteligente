@@ -1,0 +1,46 @@
+---
+const year = new Date().getFullYear();
+---
+
+<footer class="mt-24 border-t border-paper/10 bg-ink-900/40">
+	<div class="mx-auto grid max-w-7xl gap-10 px-5 py-12 sm:px-8 md:grid-cols-[1.4fr_1fr_1fr]">
+		<div>
+			<p class="font-display text-2xl text-paper">Meridiano</p>
+			<p class="mt-3 max-w-sm text-sm leading-relaxed text-muted">
+				Revista editorial independiente sobre cultura, ciencia, territorio y patrimonio del sur
+				de Chile. Publicamos despacio y con fuentes a la vista.
+			</p>
+		</div>
+
+		<div>
+			<p class="eyebrow text-muted/70">Secciones</p>
+			<ul class="mt-4 space-y-2 text-sm text-muted">
+				<li><a href="/" class="transition hover:text-accent">Catálogo de artículos</a></li>
+				<li><a href="/colecciones" class="transition hover:text-accent">Colecciones</a></li>
+				<li><a href="/autores" class="transition hover:text-accent">Autores</a></li>
+				<li><a href="/archivo" class="transition hover:text-accent">Archivo editorial</a></li>
+			</ul>
+		</div>
+
+		<div>
+			<p class="eyebrow text-muted/70">Estados de publicación</p>
+			<ul class="mt-4 space-y-2 text-sm text-muted">
+				<li class="flex items-center gap-2">
+					<span class="size-1.5 rounded-full bg-emerald-status"></span> Publicado · visible en el catálogo
+				</li>
+				<li class="flex items-center gap-2">
+					<span class="size-1.5 rounded-full bg-amber-status"></span> Borrador · en edición
+				</li>
+				<li class="flex items-center gap-2">
+					<span class="size-1.5 rounded-full bg-slate-status"></span> Archivado · fuera de circulación
+				</li>
+			</ul>
+		</div>
+	</div>
+
+	<div class="border-t border-paper/10">
+		<p class="mx-auto max-w-7xl px-5 py-5 text-xs text-muted/60 sm:px-8">
+			© {year} Meridiano. Contenidos de demostración con datos estructurados en JSON.
+		</p>
+	</div>
+</footer>

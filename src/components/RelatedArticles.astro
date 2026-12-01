@@ -1,0 +1,54 @@
+---
+import { formatDate } from '../lib/format';
+import type { ResolvedArticle } from '../lib/types';
+
+interface Props {
+	articles: ResolvedArticle[];
+	title?: string;
+}
+
+const { articles, title = 'Seguir leyendo' } = Astro.props;
+---
+
+{
+	articles.length > 0 && (
+		<section class="mt-16 border-t border-paper/10 pt-10" aria-labelledby="relacionados">
+			<div class="flex items-baseline justify-between gap-4">
+				<h2 id="relacionados" class="font-display text-2xl text-paper">
+					{title}
+				</h2>
+				<p class="eyebrow text-muted/50">Artículos relacionados</p>
+			</div>
+
+			<div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+				{articles.map((article) => (
+					<a
+						href={`/articulos/${article.slug}`}
+						class="group flex gap-4 rounded-sm border border-paper/10 bg-ink-900/40 p-3 transition hover:border-accent/35 hover:bg-ink-850"
+					>
+						<img
+							src={article.coverImage}
+							alt=""
+							width="1200"
+							height="800"
+							loading="lazy"
+							decoding="async"
+							class="h-20 w-24 shrink-0 rounded-sm object-cover"
+						/>
+						<div class="min-w-0">
+							<span class="eyebrow" style={`color:${article.category.accent}`}>
+								{article.category.name}
+							</span>
+							<h3 class="mt-1 font-display text-base leading-snug text-paper transition group-hover:text-accent-soft">
+								{article.title}
+							</h3>
+							<p class="mt-1 text-xs text-muted/70">
+								{article.author.name} · {formatDate(article.publishedAt)}
+							</p>
+						</div>
+					</a>
+				))}
+			</div>
+		</section>
+	)
+}

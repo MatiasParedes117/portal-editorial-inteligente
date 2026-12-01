@@ -1,11 +1,78 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
+import MainLayout from '../layouts/MainLayout.astro';
+import FilterPanel from '../components/FilterPanel.astro';
+import ArticleGrid from '../components/ArticleGrid.astro';
+import {
+	authors,
+	categories,
+	collections,
+	publishedArticles,
+	resolveArticle,
+	tags,
+} from '../lib/articles';
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+const published = publishedArticles.map(resolveArticle);
+
+const stats = [
+	{ value: published.length, label: 'Artículos publicados' },
+	{ value: authors.length, label: 'Autores' },
+	{ value: categories.length, label: 'Categorías' },
+	{ value: collections.length, label: 'Colecciones' },
+];
 ---
 
-<Layout>
-	<Welcome />
-</Layout>
+<MainLayout title="Meridiano">
+	<section class="border-b border-paper/10">
+		<div class="mx-auto max-w-7xl px-5 pb-14 pt-14 sm:px-8 lg:pt-20">
+			<p class="eyebrow text-accent">Edición N.º 12 · Verano 2026</p>
+			<div class="mt-5 grid gap-8 lg:grid-cols-[1.5fr_1fr] lg:items-end">
+				<h1
+					class="max-w-3xl font-display text-4xl leading-[1.06] tracking-tight text-paper sm:text-5xl lg:text-6xl"
+				>
+					Historias del sur,<br class="hidden sm:block" /> contadas despacio.
+				</h1>
+				<p class="max-w-md text-sm leading-relaxed text-muted lg:justify-self-end">
+					Cultura, ciencia, territorio y patrimonio desde Los Lagos. Un catálogo abierto de
+					reportajes, ensayos y entrevistas hechos con tiempo y con fuentes a la vista.
+				</p>
+			</div>
+
+			<dl class="mt-10 grid grid-cols-2 gap-px overflow-hidden rounded-sm border border-paper/10 bg-paper/10 sm:grid-cols-4">
+				{
+					stats.map((stat) => (
+						<div class="bg-ink-950 px-5 py-5">
+							<dt class="eyebrow text-muted">{stat.label}</dt>
+							<dd class="mt-2 font-display text-3xl text-paper">{stat.value}</dd>
+						</div>
+					))
+				}
+			</dl>
+		</div>
+	</section>
+
+	<section class="mx-auto max-w-7xl px-5 py-12 sm:px-8" aria-labelledby="catalogo">
+		<div class="mb-8 flex flex-wrap items-end justify-between gap-4">
+			<div>
+				<h2 id="catalogo" class="font-display text-3xl text-paper">Catálogo de artículos</h2>
+				<p class="mt-2 text-sm text-muted">
+					Solo se muestran contenidos publicados. Los borradores y archivados viven en la
+					<a href="/archivo" class="text-accent underline decoration-accent/40 underline-offset-4 hover:decoration-accent">
+						sala de archivo
+					</a>.
+				</p>
+			</div>
+		</div>
+
+		<div class="grid gap-8 lg:grid-cols-[290px_1fr] lg:items-start">
+			<aside class="lg:sticky lg:top-24" aria-label="Filtros del catálogo">
+				<FilterPanel authors={authors} categories={categories} tags={tags} action="/" />
+			</aside>
+
+			<ArticleGrid articles={published} />
+		</div>
+	</section>
+
+	<script>
+		import '../scripts/catalog-filters';
+	</script>
+</MainLayout>

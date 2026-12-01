@@ -1,0 +1,44 @@
+[
+	{
+		"id": "cat-01",
+		"slug": "cultura",
+		"name": "Cultura",
+		"description": "Artes, música, cine y formas de vida que sostienen la conversación pública.",
+		"accent": "#d8a24a"
+	},
+	{
+		"id": "cat-02",
+		"slug": "ciencia",
+		"name": "Ciencia",
+		"description": "Investigación del sur: océano, bosques, clima y datos que explican el territorio.",
+		"accent": "#6fa8c9"
+	},
+	{
+		"id": "cat-03",
+		"slug": "territorio",
+		"name": "Territorio",
+		"description": "Caletas, caminos y comunidades que habitan la geografía austral.",
+		"accent": "#7fae7a"
+	},
+	{
+		"id": "cat-04",
+		"slug": "patrimonio",
+		"name": "Patrimonio",
+		"description": "Archivos, oficios y memorias materiales de la industria y la vida portuaria.",
+		"accent": "#b98a6a"
+	},
+	{
+		"id": "cat-05",
+		"slug": "innovacion",
+		"name": "Innovación",
+		"description": "Soluciones pequeñas, tecnologías reparables y proyectos que nacen con lo que hay.",
+		"accent": "#9b8ec4"
+	},
+	{
+		"id": "cat-06",
+		"slug": "entrevistas",
+		"name": "Entrevistas",
+		"description": "Conversaciones extensas con quienes trabajan lejos del centro.",
+		"accent": "#c98b8b"
+	}
+]

@@ -1,0 +1,18 @@
+[
+	{ "id": "tag-01", "slug": "fotografia", "name": "Fotografía" },
+	{ "id": "tag-02", "slug": "musica", "name": "Música" },
+	{ "id": "tag-03", "slug": "memoria", "name": "Memoria" },
+	{ "id": "tag-04", "slug": "cine", "name": "Cine" },
+	{ "id": "tag-05", "slug": "literatura", "name": "Literatura" },
+	{ "id": "tag-06", "slug": "oceano", "name": "Océano" },
+	{ "id": "tag-07", "slug": "bosque", "name": "Bosque" },
+	{ "id": "tag-08", "slug": "ruralidad", "name": "Ruralidad" },
+	{ "id": "tag-09", "slug": "educacion", "name": "Educación" },
+	{ "id": "tag-10", "slug": "tecnologia", "name": "Tecnología" },
+	{ "id": "tag-11", "slug": "artesania", "name": "Artesanía" },
+	{ "id": "tag-12", "slug": "archivo", "name": "Archivo" },
+	{ "id": "tag-13", "slug": "gastronomia", "name": "Gastronomía" },
+	{ "id": "tag-14", "slug": "urbanismo", "name": "Urbanismo" },
+	{ "id": "tag-15", "slug": "clima", "name": "Clima" },
+	{ "id": "tag-16", "slug": "genero", "name": "Género" }
+]

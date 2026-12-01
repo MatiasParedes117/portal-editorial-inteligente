@@ -1,0 +1,482 @@
+[
+	{
+		"id": "art-01",
+		"slug": "la-ultima-tejedora-de-quel",
+		"title": "La última tejedora de Quel",
+		"description": "A sus ochenta y dos años, Herminda Nahuelpán sigue montando el telar cada mañana. En su casa de Quel quedan los últimos ponchos tejidos con lana de oveja y tintes de corteza.",
+		"content": [
+			"El telar ocupa el centro del living y obliga a caminar de lado. Herminda Nahuelpán lo arma en enero y lo desarma en mayo, cuando la lana empieza a picar en las manos. Entre esas dos fechas produce no más de seis ponchos al año, todos encargados con meses de anticipación por vecinos y profesores que vienen de Osorno.",
+			"El oficio llegó a ella por línea materna, pero el mercado cambió más rápido que la técnica. Cuenta que antes se tejía para abrigarse y ahora se teje para recordar. Varias de sus clientas compran el poncho y lo guardan en un cajón, sin usarlo, porque les parece demasiado valioso para el invierno de la ciudad.",
+			"Herminda no tiene aprendices. Su hija vive en Santiago y sus nietas prefieren el teléfono al huso. Aun así, cada verano acepta a dos o tres visitantes que quieren aprender el punto básico. «No enseño para que hagan ponchos», dice. «Enseño para que sepan cuánto cuesta uno»."
+		],
+		"coverImage": "/covers/art-01.svg",
+		"authorId": "aut-05",
+		"categoryId": "cat-01",
+		"tagIds": ["tag-11", "tag-03", "tag-08"],
+		"collectionId": "col-01",
+		"status": "published",
+		"createdAt": "2026-01-18",
+		"publishedAt": "2026-03-12",
+		"relatedIds": ["art-02", "art-03", "art-16"]
+	},
+	{
+		"id": "art-02",
+		"slug": "el-pan-de-la-madrugada",
+		"title": "El pan de la madrugada",
+		"description": "En la panadería de Río Negro el horno se enciende a las tres de la mañana. El pan amasa la vida de una familia que lleva cuarenta años levantándose antes que el pueblo.",
+		"content": [
+			"A las tres de la mañana la panadería La Espiga ya tiene las luces encendidas. Óscar Vidal calienta el horno de leña, pesa la harina y conversa con la radio mientras la masa reposa. A esa hora no hay clientes, solo el ruido del fuego y el olor dulce que se cuela por las ventanas cerradas.",
+			"El pan de Río Negro se vende por kilos y no por unidad. Se hace con harina local, sal de mar y una masa madre que tiene más años que el negocio. Óscar asegura que la receta nunca cambió, aunque el barrio sí: antes había cuatro panaderías, ahora quedan dos y una vende bollos congelados.",
+			"Su hija Daniela volvió del sur hace tres años para hacerse cargo de las cuentas y del mostrador. No aprendió el oficio completo, pero sabe calcular el precio del kilo con precisión de contadora. «El pan no da para lujos», dice. «Da para levantarse temprano y para que el pueblo tenga algo caliente en la mesa»."
+		],
+		"coverImage": "/covers/art-02.svg",
+		"authorId": "aut-03",
+		"categoryId": "cat-01",
+		"tagIds": ["tag-13", "tag-03", "tag-08"],
+		"collectionId": "col-01",
+		"status": "published",
+		"createdAt": "2025-12-10",
+		"publishedAt": "2026-02-03",
+		"relatedIds": ["art-01", "art-04", "art-08"]
+	},
+	{
+		"id": "art-03",
+		"slug": "carpinteros-de-ribera",
+		"title": "Los carpinteros de ribera",
+		"description": "Quedan pocos astilleros artesanales en la costa. En Maullín, tres hermanos siguen construyendo lanchas de madera con planos que se dibujan a mano.",
+		"content": [
+			"El taller de los Aravena huele a brea y a aserrín húmedo. Tres hermanos trabajan en una lancha de siete metros que debe estar lista antes de la temporada de pesca. No usan planos digitales: el diseño se traza con tiza sobre el piso y se corrige con el ojo de quien ha visto cientos de embarcaciones salir al agua.",
+			"La carpintería de ribera fue durante décadas el oficio más respetado de la caleta. Hoy compite con cascos de fibra de vidrio importados que se compran en cuotas y se reparan con resina. Los Aravena no niegan la ventaja: reconocen que su trabajo es más caro y más lento, pero dicen que una lancha de madera bien cuidada dura cuarenta años.",
+			"El hermano menor, Luis, es el único que ha pensado en dejar el oficio. Tiene cuarenta y cuatro años y una lesión en la espalda. Sin embargo, cada vez que una embarcación nueva toca el agua, vuelve al taller. «Uno no elige esto por plata», dice. «Lo elige porque ve la lancha navegar y se le olvida el invierno»."
+		],
+		"coverImage": "/covers/art-03.svg",
+		"authorId": "aut-04",
+		"categoryId": "cat-04",
+		"tagIds": ["tag-11", "tag-03", "tag-12"],
+		"collectionId": "col-01",
+		"status": "published",
+		"createdAt": "2025-09-02",
+		"publishedAt": "2025-11-20",
+		"relatedIds": ["art-01", "art-10", "art-06"]
+	},
+	{
+		"id": "art-04",
+		"slug": "sal-en-las-manos",
+		"title": "Sal en las manos",
+		"description": "Un ensayo fotográfico sobre las salinas de la costa de Los Lagos, donde el trabajo se mide en marea y en paciencia.",
+		"content": [
+			"Las salinas no parecen un lugar de trabajo hasta que alguien camina sobre ellas. Son cuadros de agua poco profunda separados por bordes de tierra, y el sol hace el resto. En la costa de Los Lagos quedan pocas, casi todas familiares, atendidas por dos o tres personas que conocen el calendario de la evaporación como un agricultor conoce el de la lluvia.",
+			"El proceso dura semanas y no admite atajos. Se llena el estanque, se espera, se raspa la sal con una pala de madera y se apila en conos blancos que brillan al atardecer. La imagen más repetida del oficio es la del montón de sal, pero el momento decisivo es otro: cuando el salinero mete la mano en el agua y decide, por la textura, si ya está lista.",
+			"Este ensayo fue realizado durante cuatro visitas entre febrero y abril, siempre con marea baja. Las fotografías buscan lo que no aparece en las postales: las grietas de las manos, los baldes remendados, la sombra del cuerpo sobre el agua quieta."
+		],
+		"coverImage": "/covers/art-04.svg",
+		"authorId": "aut-03",
+		"categoryId": "cat-03",
+		"tagIds": ["tag-01", "tag-08", "tag-03"],
+		"collectionId": "col-01",
+		"status": "published",
+		"createdAt": "2026-03-01",
+		"publishedAt": "2026-04-18",
+		"relatedIds": ["art-02", "art-06", "art-22"]
+	},
+	{
+		"id": "art-05",
+		"slug": "mareas-que-se-adelantan",
+		"title": "Mareas que se adelantan",
+		"description": "Un equipo de la Universidad de Los Lagos mide mareas en caletas del sur. Los registros muestran cambios que afectan la pesca y obligan a redibujar los horarios de trabajo.",
+		"content": [
+			"Durante dos años, un equipo de oceanógrafos instaló sensores de presión en seis caletas entre Maullín y Calbuco. Los datos, todavía en revisión, muestran que ciertos eventos de marea alta llegan hasta cuarenta minutos antes de lo previsto por las tablas históricas. Para quien trabaja en el intermareal, cuarenta minutos son la diferencia entre cosechar y volver con las manos vacías.",
+			"El proyecto nació de una queja repetida en reuniones de pescadores: «la marea ya no respeta el calendario». La investigación no buscaba confirmar esa frase, sino traducirla a series de tiempo comparables. Los primeros resultados apuntan a una combinación de cambios en el nivel medio del mar y de alteraciones locales en la batimetría de las caletas.",
+			"El equipo trabaja ahora en una versión sencilla de la tabla de mareas, pensada para imprimirse y colgarse en la sede social. No incluye modelos ni proyecciones: solo las horas corregidas para el próximo mes. La ciencia, dicen, también se mide por su capacidad de llegar a tiempo."
+		],
+		"coverImage": "/covers/art-05.svg",
+		"authorId": "aut-02",
+		"categoryId": "cat-02",
+		"tagIds": ["tag-06", "tag-15", "tag-10"],
+		"collectionId": "col-02",
+		"status": "published",
+		"createdAt": "2026-04-10",
+		"publishedAt": "2026-06-05",
+		"relatedIds": ["art-07", "art-08", "art-18"]
+	},
+	{
+		"id": "art-06",
+		"slug": "el-ultimo-faro-del-canal",
+		"title": "El último faro del canal",
+		"description": "El faro de Punta Corona lleva más de un siglo encendido. Su último torrero habla de inviernos sin luz eléctrica, barcos perdidos y una rutina que ya no existe.",
+		"content": [
+			"El faro de Punta Corona se ve desde lejos: una torre blanca con una franja roja que se levanta sobre la roca. Fue construido a fines del siglo XIX y funcionó con combustible hasta 1998, cuando llegó la energía solar. Su último torrero, Rubén Oyarzo, vivió allí veintidós años con su familia y todavía recuerda el peso de los bidones de parafina.",
+			"La rutina era estricta. Encender la lámpara al atardecer, limpiar el vidrio cada mañana, registrar el clima cada seis horas. En invierno, el viento arrancaba las tejas del techo y la familia dormía con botas. Rubén dice que lo más difícil no era el aislamiento, sino la responsabilidad: una luz apagada podía costar un naufragio.",
+			"Hoy el faro es automático y depende de un panel solar que un técnico revisa dos veces al año. Rubén vive en Ancud y vuelve cada tanto a mirarlo desde la playa. No le molesta que ya no necesite un torrero. Le molesta, dice, que nadie recuerde el nombre del que estuvo antes que él."
+		],
+		"coverImage": "/covers/art-06.svg",
+		"authorId": "aut-03",
+		"categoryId": "cat-04",
+		"tagIds": ["tag-06", "tag-03", "tag-01"],
+		"collectionId": "col-02",
+		"status": "published",
+		"createdAt": "2025-07-22",
+		"publishedAt": "2025-09-14",
+		"relatedIds": ["art-03", "art-04", "art-10"]
+	},
+	{
+		"id": "art-07",
+		"slug": "algas-el-oro-verde-del-sur",
+		"title": "Algas: el oro verde del sur",
+		"description": "La demanda internacional de algas convirtió un recurso de subsistencia en una cadena de exportación. Pescadores y científicos discuten cómo cosechar sin arrasar.",
+		"content": [
+			"El cochayuyo y el luga dejaron de ser alimento de invierno para transformarse en materia prima de cosméticos, fertilizantes y aditivos alimentarios. En los últimos diez años, el precio del alga seca se multiplicó y las playas del sur comenzaron a llenarse de recolectores con carretillas, sacos y permisos provisorios.",
+			"El aumento del precio trajo empleo y también un problema. La recolección se hace con chuzo y machete, y no siempre respeta la talla mínima. Los biólogos marinos advierten que las praderas de alga tardan entre tres y cinco años en recuperarse, mientras que la demanda se renueva cada temporada.",
+			"En una caleta de Carelmapu, un grupo de pescadoras empezó a experimentar con cosecha rotativa: dividen el sector en parcelas y dejan descansar cada una dos años. No es una solución definitiva, pero es la primera vez que el acuerdo se toma antes de que llegue la inspección. El mercado, dicen, no va a esperar."
+		],
+		"coverImage": "/covers/art-07.svg",
+		"authorId": "aut-08",
+		"categoryId": "cat-05",
+		"tagIds": ["tag-06", "tag-10", "tag-08"],
+		"collectionId": "col-02",
+		"status": "published",
+		"createdAt": "2026-07-02",
+		"publishedAt": "2026-08-22",
+		"relatedIds": ["art-05", "art-19", "art-09"]
+	},
+	{
+		"id": "art-08",
+		"slug": "buzos-de-baja-visibilidad",
+		"title": "Buzos de baja visibilidad",
+		"description": "Trabajan en aguas turbias, casi a ciegas, extrayendo cholgas y erizos. Tres buzos de Calbuco cuentan cómo es bajar sin ver el fondo.",
+		"content": [
+			"En Calbuco, el agua rara vez es transparente. La mezcla de ríos y mareas deja una capa marrón que reduce la visibilidad a menos de un metro. Los buzos que trabajan allí no ven el fondo: lo buscan con las manos, guiándose por la textura de las rocas y la temperatura de las corrientes.",
+			"La faena empieza antes del amanecer y dura lo que dura la marea. Un buzo puede sumergirse veinte veces en una jornada, con intervalos de descanso obligatorios. El traje seco pesa, la linterna se empaña y el frío se mete por las muñecas, pero el riesgo mayor es otro: perder la referencia del cabo que une al buzo con la lancha.",
+			"Los tres buzos entrevistados coinciden en que el oficio se aprende en el agua, no en un curso. También coinciden en que cada año hay menos jóvenes dispuestos a hacerlo. «Bajar sin ver no es valentía», dice uno. «Es costumbre»."
+		],
+		"coverImage": "/covers/art-08.svg",
+		"authorId": "aut-08",
+		"categoryId": "cat-03",
+		"tagIds": ["tag-06", "tag-08", "tag-03"],
+		"collectionId": "col-02",
+		"status": "published",
+		"createdAt": "2025-11-15",
+		"publishedAt": "2026-01-27",
+		"relatedIds": ["art-05", "art-09", "art-02"]
+	},
+	{
+		"id": "art-09",
+		"slug": "la-voz-de-los-pescadores",
+		"title": "La voz de los pescadores",
+		"description": "Entrevista a Marta Uribe, dirigenta de una caleta de Chiloé que pasó de vender pescado a organizar una cooperativa de mujeres.",
+		"content": [
+			"Marta Uribe lleva veinte años levantándose a las cuatro de la mañana. Primero fue para acompañar a su padre al muelle; después, para vender lo que su marido traía del mar; hoy, para revisar los pedidos de la cooperativa que fundó con otras once mujeres de la caleta.",
+			"La cooperativa nació de una urgencia: los intermediarios pagaban el kilo de cholga a un precio que no cubría el hielo. Durante meses, las mujeres se reunieron en la sede social a discutir números que nadie les había enseñado a leer. Aprendieron contabilidad básica con una profesora jubilada y consiguieron su primera cámara de frío con un fondo regional.",
+			"«La palabra cooperativa asusta porque suena a política», dice Marta. «Pero es una forma de decir que si vendemos juntas, nos pagan mejor». Hoy procesan y venden directo a restaurantes de Puerto Montt. No han eliminado a los intermediarios, pero ya no dependen de ellos."
+		],
+		"coverImage": "/covers/art-09.svg",
+		"authorId": "aut-01",
+		"categoryId": "cat-06",
+		"tagIds": ["tag-06", "tag-03"],
+		"collectionId": "col-02",
+		"status": "published",
+		"createdAt": "2025-10-05",
+		"publishedAt": "2025-12-02",
+		"relatedIds": ["art-08", "art-07", "art-22"]
+	},
+	{
+		"id": "art-10",
+		"slug": "el-vapor-que-no-volvio",
+		"title": "El vapor que no volvió",
+		"description": "Una carta de 1923, un puerto y un barco que desapareció en el canal. La historia del vapor Armando, reconstruida desde el archivo y la memoria oral.",
+		"content": [
+			"El vapor Armando zarpó de Puerto Montt un martes de julio de 1923 con carga de madera y dieciocho tripulantes. Nunca llegó a su destino. La búsqueda duró once días y no encontró ni un tablón. El caso quedó archivado como «naufragio por causa desconocida», una fórmula que en la época servía para cerrar expedientes sin explicar nada.",
+			"La historia volvió a aparecer en 2019, cuando una familia de Calbuco donó al archivo municipal una carta escrita por uno de los tripulantes. En ella se menciona una falla en la caldera y una escala no autorizada en un canal secundario. El documento no resuelve el misterio, pero cambia la pregunta: ya no se trata de dónde se hundió, sino de por qué zarpó.",
+			"Este reportaje reconstruye el viaje con documentos de la Capitanía de Puerto, notas de prensa de la época y testimonios de descendientes. La conclusión más honesta es también la menos cinematográfica: el vapor se perdió por una suma de decisiones pequeñas, tomadas con prisa y sin margen de error."
+		],
+		"coverImage": "/covers/art-10.svg",
+		"authorId": "aut-04",
+		"categoryId": "cat-04",
+		"tagIds": ["tag-03", "tag-12", "tag-06"],
+		"collectionId": "col-03",
+		"status": "published",
+		"createdAt": "2025-05-20",
+		"publishedAt": "2025-07-08",
+		"relatedIds": ["art-03", "art-11", "art-06"]
+	},
+	{
+		"id": "art-11",
+		"slug": "planos-de-una-ciudad-que-fue",
+		"title": "Planos de una ciudad que fue",
+		"description": "Los planos originales de Puerto Montt se guardan en un archivo con humedad y sin digitalizar. Un equipo de diseñadores intenta salvarlos antes de que el papel ceda.",
+		"content": [
+			"En una oficina del centro de Puerto Montt hay un mueble metálico con planos que datan de 1912. Están dibujados a tinta sobre papel vegetal, doblados en cuatro y rotulados a mano. Algunos tienen manchas de humedad; otros se rompen al desplegarlos. Nadie los consulta desde hace años porque el archivo no tiene una sala de lectura.",
+			"Un grupo de diseñadores y estudiantes de arquitectura empezó a fotografiar los planos con un soporte casero: una mesa de luz, dos focos y una cámara fija. El objetivo no es hacer un libro, sino detener el deterioro. Cada imagen se acompaña de una ficha con la fecha, la escala y los nombres que aparecen en los márgenes.",
+			"Los planos muestran una ciudad más densa de lo que sugiere la memoria colectiva: calles que hoy son pasajes, una línea de tranvía que nunca se construyó y un borde costero que se ganó al mar. «No es nostalgia», dice una de las responsables. «Es entender que la ciudad no siempre fue así»."
+		],
+		"coverImage": "/covers/art-11.svg",
+		"authorId": "aut-07",
+		"categoryId": "cat-04",
+		"tagIds": ["tag-14", "tag-12", "tag-03"],
+		"collectionId": "col-03",
+		"status": "published",
+		"createdAt": "2026-01-05",
+		"publishedAt": "2026-02-19",
+		"relatedIds": ["art-10", "art-12", "art-03"]
+	},
+	{
+		"id": "art-12",
+		"slug": "los-obreros-del-carbon",
+		"title": "Los obreros del carbón",
+		"description": "Borrador en revisión: relatos de tres familias de mineros que llegaron al sur desde Lota y reconstruyeron su vida cerca del puerto.",
+		"content": [
+			"Entre 1950 y 1975, varias familias de mineros del carbón se trasladaron desde la cuenca de Arauco hacia los puertos del sur. Llegaron con cajas de herramientas, fotografías envueltas en diarios y la idea de que el trabajo en el carbón era un oficio con destino.",
+			"Este reportaje reúne los testimonios de tres de esas familias. Los relatos no hablan solo de la mina: hablan de cómo se armó un barrio, de las escuelas nocturnas, de las cooperativas de consumo y de la forma en que el sindicato se convirtió en la única institución que respondía cuando el Estado no llegaba.",
+			"El texto está en revisión editorial. Falta contrastar dos fechas y conseguir una fotografía del sindicato que una de las entrevistadas ofrece en préstamo. No se publicará hasta que esas verificaciones estén cerradas."
+		],
+		"coverImage": "/covers/art-12.svg",
+		"authorId": "aut-04",
+		"categoryId": "cat-04",
+		"tagIds": ["tag-03", "tag-12"],
+		"collectionId": "col-03",
+		"status": "draft",
+		"createdAt": "2026-08-14",
+		"publishedAt": null,
+		"relatedIds": ["art-10", "art-11", "art-13"]
+	},
+	{
+		"id": "art-13",
+		"slug": "ruido-de-maquinas",
+		"title": "Ruido de máquinas",
+		"description": "Archivado: una crónica sobre el cine documental industrial del sur, retirada del catálogo por problemas de derechos de imagen.",
+		"content": [
+			"Entre 1958 y 1972, varias empresas del sur financiaron documentales sobre sus propias faenas. Las películas se proyectaban en escuelas, sindicatos y ferias, y mostraban máquinas limpias, obreros sonrientes y un progreso sin conflictos. Eran propaganda, pero también el único registro audiovisual de ciertos procesos industriales.",
+			"Esta crónica revisaba diez de esos documentales y contrastaba su relato con entrevistas a trabajadores que aparecían en ellos. La investigación encontró que varios de los obreros filmados nunca dieron su autorización y que algunas familias no sabían que las imágenes seguían circulando.",
+			"El artículo fue retirado del catálogo mientras se resuelve la cesión de derechos. Se mantiene aquí como registro de la investigación y no debe citarse como fuente publicada."
+		],
+		"coverImage": "/covers/art-13.svg",
+		"authorId": "aut-06",
+		"categoryId": "cat-04",
+		"tagIds": ["tag-04", "tag-12", "tag-03"],
+		"collectionId": "col-03",
+		"status": "archived",
+		"createdAt": "2024-09-01",
+		"publishedAt": "2024-11-12",
+		"relatedIds": ["art-10", "art-12", "art-23"]
+	},
+	{
+		"id": "art-14",
+		"slug": "una-radio-en-el-archipielago",
+		"title": "Una radio en el archipiélago",
+		"description": "En una isla sin señal telefónica, una radio comunitaria transmite el precio del pescado, los avisos de marea y los cumpleaños del pueblo.",
+		"content": [
+			"La radio funciona en una casa de madera con un cartel pintado a mano. Tiene un transmisor de 50 watts, una consola de segunda mano y una antena que se sostiene con alambre. Su cobertura no pasa de las islas vecinas, pero para quienes viven allí es la única señal que llega todos los días.",
+			"La programación se arma en una pizarra. A las siete, el saludo y el estado del tiempo; a las ocho, el precio de los mariscos; al mediodía, mensajes y encargos; en la tarde, música a pedido. Los cumpleaños ocupan un bloque fijo porque, según la conductora, «aquí nadie tiene teléfono para recibir felicitaciones».",
+			"La radio se financia con cuñas de almacenes y con una rifa anual. Estuvo a punto de cerrar en 2020, cuando se quemó el transmisor. Los vecinos juntaron el dinero en tres semanas. «La radio no es un medio», dice su conductora. «Es la plaza del pueblo»."
+		],
+		"coverImage": "/covers/art-14.svg",
+		"authorId": "aut-01",
+		"categoryId": "cat-01",
+		"tagIds": ["tag-02", "tag-08", "tag-03"],
+		"collectionId": "col-04",
+		"status": "published",
+		"createdAt": "2026-04-02",
+		"publishedAt": "2026-05-30",
+		"relatedIds": ["art-16", "art-17", "art-03"]
+	},
+	{
+		"id": "art-15",
+		"slug": "la-escuela-de-mar",
+		"title": "La escuela de mar",
+		"description": "Borrador: una escuela rural de Chiloé organiza sus clases según la marea. El texto espera la autorización de las familias para publicar fotografías.",
+		"content": [
+			"En la escuela de una isla del archipiélago, el horario no se organiza solo por asignaturas. Dos veces por semana, los estudiantes salen a la playa a trabajar en el proyecto de ciencias: miden la marea, registran la temperatura del agua y anotan qué especies aparecen en la orilla.",
+			"La profesora a cargo lleva ocho años en la escuela y ha convertido el intermareal en un laboratorio. Los cuadernos de los estudiantes tienen dibujos de algas, tablas de datos y preguntas que no siempre se responden. El programa oficial exige contenidos, pero no impide que se ense\u00f1en con el territorio.",
+			"Este reportaje está en borrador. Las fotografías requieren autorización de las familias y el texto necesita una revisión de datos con la profesora. Se publicará cuando ambas condiciones estén cumplidas."
+		],
+		"coverImage": "/covers/art-15.svg",
+		"authorId": "aut-05",
+		"categoryId": "cat-03",
+		"tagIds": ["tag-09", "tag-08", "tag-06"],
+		"collectionId": "col-04",
+		"status": "draft",
+		"createdAt": "2026-09-20",
+		"publishedAt": null,
+		"relatedIds": ["art-14", "art-17", "art-21"]
+	},
+	{
+		"id": "art-16",
+		"slug": "canto-a-la-lluvia",
+		"title": "Canto a la lluvia",
+		"description": "Un grupo de cantoras de Chiloé recupera canciones que solo se transmitían en velorios y mingas. Grabaron un disco en una cocina, con micrófonos prestados.",
+		"content": [
+			"Las canciones se aprendían de oído, en la cocina, mientras se pelaban papas. Nadie las escribía. Cuando una cantora moría, su repertorio se perdía con ella, salvo que alguien de la familia lo hubiera memorizado. Ese fue el punto de partida de un grupo de mujeres de Chiloé que decidió grabar lo que quedaba.",
+			"El disco se registró en tres sesiones, en la cocina de una de ellas, con un micrófono prestado y una grabadora portátil. No hay mezcla ni corrección: se escuchan las sillas, la lluvia en el techo y las risas cuando alguien se equivoca. La decisión fue deliberada: querían que el disco sonara como suena una casa.",
+			"El repertorio incluye canciones de velorio, de minga y de navegación. Algunas tienen letras que hablan de barcos que ya no existen. Otras son solo melodías sin palabras. «No las rescatamos para el museo», dice una de las cantoras. «Las cantamos para que no se nos olviden»."
+		],
+		"coverImage": "/covers/art-16.svg",
+		"authorId": "aut-06",
+		"categoryId": "cat-01",
+		"tagIds": ["tag-02", "tag-03"],
+		"collectionId": "col-04",
+		"status": "published",
+		"createdAt": "2025-08-11",
+		"publishedAt": "2025-10-11",
+		"relatedIds": ["art-14", "art-17", "art-01"]
+	},
+	{
+		"id": "art-17",
+		"slug": "los-nombres-del-agua",
+		"title": "Los nombres del agua",
+		"description": "Un ensayo sobre las palabras que el castellano de Chiloé usa para nombrar la lluvia, la marea y los barcos. La lengua como mapa del territorio.",
+		"content": [
+			"En Chiloé, la lluvia tiene más nombres que en cualquier otra parte del país. Está la lluvia fina que no moja, la que llega de lado, la que dura tres días y la que anuncia viento. Cada una tiene una palabra distinta, y cada palabra implica una forma de salir o no salir de la casa.",
+			"Lo mismo ocurre con el mar. Hay nombres para la marea que sube sin viento, para el agua que se queda entre las rocas y para el momento exacto en que la corriente cambia de dirección. Muchos de esos términos no aparecen en los diccionarios y se están perdiendo con las generaciones que los usaban a diario.",
+			"Este ensayo no pretende hacer un inventario exhaustivo. Busca mostrar que el lenguaje no es un adorno del territorio, sino una herramienta de trabajo: quien conoce los nombres del agua puede decidir cuándo salir, qué sembrar y dónde esperar. Perder esas palabras es perder parte de esa capacidad."
+		],
+		"coverImage": "/covers/art-17.svg",
+		"authorId": "aut-05",
+		"categoryId": "cat-01",
+		"tagIds": ["tag-05", "tag-06", "tag-03"],
+		"collectionId": "col-04",
+		"status": "published",
+		"createdAt": "2026-06-01",
+		"publishedAt": "2026-07-16",
+		"relatedIds": ["art-14", "art-16", "art-24"]
+	},
+	{
+		"id": "art-18",
+		"slug": "sensores-en-el-bosque",
+		"title": "Sensores en el bosque",
+		"description": "Una red de sensores de bajo costo monitorea temperatura y humedad en un bosque nativo. Los datos se publican abiertos y los usa una escuela rural.",
+		"content": [
+			"En un bosque nativo cercano a Osorno hay diez sensores del tamaño de una caja de fósforos. Miden temperatura, humedad y luz cada quince minutos y envían los datos a un servidor alojado en la universidad. Cada sensor cuesta menos de veinte mil pesos y se puede reparar con un soldador.",
+			"La red nació como un proyecto de tesis y terminó convertida en infraestructura. Los datos se publican en un sitio abierto y se actualizan con un retraso de una hora. Una escuela rural cercana los usa en clases de ciencias: los estudiantes comparan la temperatura del bosque con la del pueblo y discuten por qué no coinciden.",
+			"Mantener la red es más difícil que instalarla. Los sensores se mojan, los cables se cortan, los animales muerden las carcasas. El equipo hace una ronda de mantenimiento cada dos meses y publica un registro de fallas. La transparencia, dicen, también es parte del experimento."
+		],
+		"coverImage": "/covers/art-18.svg",
+		"authorId": "aut-02",
+		"categoryId": "cat-02",
+		"tagIds": ["tag-07", "tag-10", "tag-15"],
+		"collectionId": "col-05",
+		"status": "published",
+		"createdAt": "2026-07-24",
+		"publishedAt": "2026-09-03",
+		"relatedIds": ["art-19", "art-20", "art-05"]
+	},
+	{
+		"id": "art-19",
+		"slug": "el-laboratorio-de-las-algas",
+		"title": "El laboratorio de las algas",
+		"description": "En un galpón de Puerto Montt, una cooperativa seca y procesa algas con máquinas diseñadas por ellos mismos. Venden a restaurantes y no a exportadoras.",
+		"content": [
+			"El galpón tiene techo de zinc y una línea de secado construida con madera y mallas metálicas. Allí, siete personas procesan algas que compran a recolectores de caletas cercanas. Lavar, cortar, secar, envasar: el proceso es simple, pero cada paso fue diseñado por el grupo después de varios intentos fallidos.",
+			"La cooperativa nació para evitar depender del precio internacional, que varía cada temporada. En lugar de vender el alga seca a granel, la procesan en hojuelas y la envasan para restaurantes y ferias. El margen es mayor, aunque el volumen es mucho menor y el trabajo más lento.",
+			"Las máquinas son la parte más visible del proyecto: un secador solar, una moledora adaptada y una selladora comprada de segunda mano. Nada está patentado. Al contrario, el grupo publica los planos en internet y recibe visitas de otras cooperativas. «Si esto funciona, que lo copien», dice uno de los socios."
+		],
+		"coverImage": "/covers/art-19.svg",
+		"authorId": "aut-08",
+		"categoryId": "cat-05",
+		"tagIds": ["tag-06", "tag-10"],
+		"collectionId": "col-05",
+		"status": "published",
+		"createdAt": "2026-09-10",
+		"publishedAt": "2026-10-21",
+		"relatedIds": ["art-07", "art-18", "art-21"]
+	},
+	{
+		"id": "art-20",
+		"slug": "datos-desde-la-turba",
+		"title": "Datos desde la turba",
+		"description": "Archivado: un reportaje sobre turberas y carbono que quedó desactualizado tras una corrección metodológica del estudio que citaba.",
+		"content": [
+			"Las turberas almacenan carbono durante siglos y lo liberan rápido cuando se secan. Un estudio regional estimó que la pérdida de turberas en Los Lagos podría duplicar las emisiones del sector agrícola. El dato fue ampliamente citado y este reportaje lo explicó con detalle.",
+			"En 2025, el equipo de investigación publicó una corrección: una parte de las mediciones se había realizado con un método que sobreestimaba la pérdida de carbono en suelos perturbados. La conclusión general se mantuvo, pero la cifra cambió de forma significativa.",
+			"El artículo fue archivado en lugar de corregido porque la serie completa de datos fue reemplazada por una nueva campaña de medición. Se conserva como registro del proceso, pero no debe usarse para citar cifras. La versión actualizada se publicará cuando el nuevo estudio esté disponible."
+		],
+		"coverImage": "/covers/art-20.svg",
+		"authorId": "aut-02",
+		"categoryId": "cat-02",
+		"tagIds": ["tag-15", "tag-07", "tag-10"],
+		"collectionId": "col-05",
+		"status": "archived",
+		"createdAt": "2024-04-12",
+		"publishedAt": "2024-06-30",
+		"relatedIds": ["art-18", "art-19", "art-05"]
+	},
+	{
+		"id": "art-21",
+		"slug": "disenar-con-lo-que-hay",
+		"title": "Diseñar con lo que hay",
+		"description": "Borrador: un taller de diseño enseña a fabricar muebles y herramientas con materiales recuperados. El texto espera el cierre del semestre para incluir resultados.",
+		"content": [
+			"El taller funciona en una bodega prestada y tiene una regla: no se compra material nuevo. Todo lo que se usa proviene de demoliciones, ferias de segunda mano o donaciones. Los estudiantes aprenden a medir, cortar y ensamblar con lo que encuentran, sin planos previos.",
+			"La metodología es sencilla y exigente. Primero se inventaria el material disponible; después se define qué se puede construir con él; al final se dibuja el plano. El orden invertido obliga a pensar el diseño desde las restricciones y no desde la idea.",
+			"El reportaje está en borrador. Falta cerrar el semestre, fotografiar los objetos terminados y conversar con los estudiantes sobre lo que aprendieron. La publicación está prevista para el próximo verano."
+		],
+		"coverImage": "/covers/art-21.svg",
+		"authorId": "aut-07",
+		"categoryId": "cat-05",
+		"tagIds": ["tag-10", "tag-11", "tag-09"],
+		"collectionId": "col-05",
+		"status": "draft",
+		"createdAt": "2026-10-02",
+		"publishedAt": null,
+		"relatedIds": ["art-19", "art-15", "art-11"]
+	},
+	{
+		"id": "art-22",
+		"slug": "la-fotografa-de-los-temporales",
+		"title": "La fotógrafa de los temporales",
+		"description": "Entrevista a Rosa Lemus, que lleva treinta años fotografiando temporales en la costa. Habla del agua, del riesgo y de las imágenes que decidió no publicar.",
+		"content": [
+			"Rosa Lemus fotografía temporales desde 1994. Sale cuando el viento supera los ochenta kilómetros por hora y vuelve cuando la cámara deja de funcionar. Sus imágenes muestran olas que cruzan el malecón, techos que vuelan y gente que mira el mar desde una ventana. Nunca muestra cuerpos.",
+			"«La foto del desastre es fácil», dice. «Lo difícil es la foto de después». Por eso la mayor parte de su archivo no son olas, sino paredes mojadas, muebles apilados y calles que se secan. Es un registro que no sirve para portadas, pero sí para entender cómo se reconstruye una casa.",
+			"En treinta años ha publicado menos de cien imágenes de un archivo de miles. El resto lo guarda porque incluye personas identificables en momentos de pérdida. «No todo lo que veo se puede mostrar», dice. «El respeto también es parte del oficio»."
+		],
+		"coverImage": "/covers/art-22.svg",
+		"authorId": "aut-01",
+		"categoryId": "cat-06",
+		"tagIds": ["tag-01", "tag-15", "tag-16"],
+		"collectionId": null,
+		"status": "published",
+		"createdAt": "2026-09-28",
+		"publishedAt": "2026-11-08",
+		"relatedIds": ["art-04", "art-09", "art-24"]
+	},
+	{
+		"id": "art-23",
+		"slug": "cine-en-provincia",
+		"title": "Cine en provincia",
+		"description": "Borrador: un cineclub sostiene la única sala de cine de una ciudad de provincia. El texto espera confirmar la cartelera del próximo año.",
+		"content": [
+			"El cineclub funciona los jueves en un salón prestado por la municipalidad. Tiene un proyector que compró con una rifa, sillas de plástico y una pantalla que se arma y desarma cada semana. La entrada cuesta lo que cada persona quiera aportar.",
+			"La programación mezcla estrenos recientes con películas que nunca llegaron al circuito comercial. El público es pequeño pero estable: profesores, estudiantes, algunos jubilados. Después de cada función hay una conversación que a veces dura más que la película.",
+			"El reportaje está en borrador porque la continuidad del cineclub depende de un convenio con la municipalidad que se renueva en marzo. Hasta entonces, la historia queda abierta."
+		],
+		"coverImage": "/covers/art-23.svg",
+		"authorId": "aut-06",
+		"categoryId": "cat-01",
+		"tagIds": ["tag-04", "tag-08"],
+		"collectionId": null,
+		"status": "draft",
+		"createdAt": "2026-06-18",
+		"publishedAt": null,
+		"relatedIds": ["art-13", "art-16", "art-24"]
+	},
+	{
+		"id": "art-24",
+		"slug": "poesia-en-tiempos-de-incendio",
+		"title": "Poesía en tiempos de incendio",
+		"description": "Después de un incendio forestal, un grupo de vecinos empezó a escribir. Un libro colectivo recoge esos textos y los devuelve al territorio como lectura pública.",
+		"content": [
+			"El incendio ocurrió en febrero y duró cuatro días. Cuando se apagó, el paisaje había cambiado de color y varias familias seguían sin casa. Un mes después, en una reunión de la junta de vecinos, alguien propuso escribir lo que había pasado. La idea no era terapéutica: era dejar constancia.",
+			"Durante seis meses, el taller se reunió cada sábado en la escuela. Los textos no son necesariamente poemas: hay listas, cartas, instrucciones para reconstruir un techo. El libro se imprimió en una imprenta local, con recursos de un fondo concursable, y se distribuyó gratis en la comuna.",
+			"«La poesía no apaga incendios», dice una de las participantes. «Pero deja un registro de lo que se perdió y de lo que decidimos no perder». El libro se lee en voz alta cada aniversario del incendio, frente al terreno donde antes había un bosque."
+		],
+		"coverImage": "/covers/art-24.svg",
+		"authorId": "aut-05",
+		"categoryId": "cat-01",
+		"tagIds": ["tag-05", "tag-15", "tag-16"],
+		"collectionId": null,
+		"status": "published",
+		"createdAt": "2026-10-09",
+		"publishedAt": "2026-11-26",
+		"relatedIds": ["art-17", "art-22", "art-23"]
+	}
+]

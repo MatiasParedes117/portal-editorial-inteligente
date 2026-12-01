@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Portada abstracta de Una radio en el archipiélago">
+	<defs>
+		<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+			<stop offset="0" stop-color="hsl(37 18% 9%)"/>
+			<stop offset="0.55" stop-color="hsl(49 16% 13%)"/>
+			<stop offset="1" stop-color="hsl(67 20% 7%)"/>
+		</linearGradient>
+		<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+			<stop offset="0" stop-color="hsl(37 65% 55%)" stop-opacity="0.55"/>
+			<stop offset="1" stop-color="hsl(37 65% 55%)" stop-opacity="0.02"/>
+		</radialGradient>
+		<filter id="grain">
+			<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+			<feColorMatrix type="saturate" values="0"/>
+			<feComponentTransfer><feFuncA type="linear" slope="0.06"/></feComponentTransfer>
+		</filter>
+	</defs>
+	<rect width="1200" height="800" fill="url(#bg)"/>
+	<path d="M-184.2076712474227 820 L75.7923287525773 820 L375.7923287525773 -20 L115.7923287525773 -20 Z" fill="hsl(77 55% 50%)" opacity="0.1293150302954018"/><path d="M13.66916106082499 820 L273.669161060825 820 L573.669161060825 -20 L313.669161060825 -20 Z" fill="hsl(37 70% 62%)" opacity="0.10212396818213165"/><path d="M192.9690172430128 820 L452.9690172430128 820 L752.9690172430128 -20 L492.9690172430128 -20 Z" fill="hsl(77 55% 50%)" opacity="0.12791950789513068"/><path d="M404.30308976210654 820 L664.3030897621065 820 L964.3030897621065 -20 L704.3030897621065 -20 Z" fill="hsl(37 70% 62%)" opacity="0.08449827449861913"/><path d="M599.6177474409342 820 L859.6177474409342 820 L1159.6177474409342 -20 L899.6177474409342 -20 Z" fill="hsl(77 55% 50%)" opacity="0.08082591968588532"/><path d="M780.1733337901533 820 L1040.1733337901533 820 L1340.1733337901533 -20 L1080.1733337901533 -20 Z" fill="hsl(37 70% 62%)" opacity="0.1274789815512486"/><path d="M971.6485062148422 820 L1231.6485062148422 820 L1531.6485062148422 -20 L1271.6485062148422 -20 Z" fill="hsl(77 55% 50%)" opacity="0.060986851281486454"/><path d="M1135.6491280253977 820 L1395.6491280253977 820 L1695.6491280253977 -20 L1435.6491280253977 -20 Z" fill="hsl(37 70% 62%)" opacity="0.12104499906534329"/><path d="M1325.9892820660025 820 L1585.9892820660025 820 L1885.9892820660025 -20 L1625.9892820660025 -20 Z" fill="hsl(77 55% 50%)" opacity="0.12751200287602843"/>
+	<rect width="1200" height="800" filter="url(#grain)" opacity="0.7"/>
+	<rect x="18" y="18" width="1164" height="764" fill="none" stroke="white" stroke-width="1" opacity="0.06"/>
+</svg>

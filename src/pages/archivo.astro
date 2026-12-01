@@ -1,0 +1,74 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import FilterPanel from '../components/FilterPanel.astro';
+import ArticleGrid from '../components/ArticleGrid.astro';
+import { authors, categories, tags, unpublishedArticles, resolveArticle } from '../lib/articles';
+
+const unpublished = unpublishedArticles.map(resolveArticle);
+const drafts = unpublished.filter((article) => article.status === 'draft').length;
+const archived = unpublished.length - drafts;
+---
+
+<MainLayout
+	title="Archivo editorial"
+	description="Sala de consulta de borradores y artículos archivados de Meridiano. Contenido no publicado."
+	noindex
+>
+	<section class="border-b border-paper/10">
+		<div class="mx-auto max-w-7xl px-5 pb-12 pt-14 sm:px-8">
+			<p class="eyebrow text-slate-status">Acceso editorial</p>
+			<div class="mt-5 grid gap-8 lg:grid-cols-[1.5fr_1fr] lg:items-end">
+				<h1 class="font-display text-4xl leading-[1.06] text-paper sm:text-5xl">
+					Archivo editorial
+				</h1>
+				<p class="max-w-md text-sm leading-relaxed text-muted lg:justify-self-end">
+					Sala de consulta para contenidos que no están publicados: borradores en edición y
+					artículos retirados. No forman parte del catálogo público y estas páginas no se
+					indexan en buscadores.
+				</p>
+			</div>
+
+			<div class="mt-8 flex flex-wrap gap-3 text-sm">
+				<span class="inline-flex items-center gap-2 rounded-full border border-amber-status/30 bg-amber-status/10 px-3 py-1.5 text-amber-status">
+					<span class="size-1.5 rounded-full bg-current"></span> {drafts} borradores
+				</span>
+				<span class="inline-flex items-center gap-2 rounded-full border border-slate-status/30 bg-slate-status/10 px-3 py-1.5 text-slate-status">
+					<span class="size-1.5 rounded-full bg-current"></span> {archived} archivados
+				</span>
+				<a
+					href="/"
+					class="rounded-full border border-paper/15 px-3 py-1.5 text-muted transition hover:border-paper/30 hover:text-paper"
+				>
+					← Volver al catálogo público
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<section class="mx-auto max-w-7xl px-5 py-12 sm:px-8" aria-labelledby="registros">
+		<h2 id="registros" class="sr-only">Registros no publicados</h2>
+
+		<div class="grid gap-8 lg:grid-cols-[290px_1fr] lg:items-start">
+			<aside class="lg:sticky lg:top-24" aria-label="Filtros del archivo">
+				<FilterPanel
+					authors={authors}
+					categories={categories}
+					tags={tags}
+					action="/archivo"
+					showStatus
+				/>
+			</aside>
+
+			<ArticleGrid
+				articles={unpublished}
+				noun="registros"
+				emptyTitle="El archivo está vacío con estos filtros"
+				emptyMessage="No hay borradores ni artículos archivados que coincidan con la búsqueda. Ajusta los filtros para ver otros registros."
+			/>
+		</div>
+	</section>
+
+	<script>
+		import '../scripts/catalog-filters';
+	</script>
+</MainLayout>

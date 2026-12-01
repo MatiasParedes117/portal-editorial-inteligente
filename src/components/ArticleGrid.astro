@@ -1,0 +1,47 @@
+---
+import ArticleCard from './ArticleCard.astro';
+import type { ResolvedArticle } from '../lib/types';
+
+interface Props {
+	articles: ResolvedArticle[];
+	noun?: string;
+	emptyTitle?: string;
+	emptyMessage?: string;
+}
+
+const {
+	articles,
+	noun = 'artículos',
+	emptyTitle = 'No encontramos resultados',
+	emptyMessage = 'Ningún artículo coincide con la búsqueda y los filtros seleccionados. Prueba con menos criterios o limpia los filtros.',
+} = Astro.props;
+---
+
+<div data-catalog>
+	<div class="mb-6 flex flex-wrap items-baseline justify-between gap-2 border-b border-paper/10 pb-3">
+		<p class="text-sm text-muted" aria-live="polite">
+			<span data-results-counter data-noun={noun}>{articles.length} de {articles.length} {noun}</span>
+		</p>
+		<p class="eyebrow text-muted/50">Ordenados por fecha</p>
+	</div>
+
+	<div class="grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
+		{articles.map((article) => <ArticleCard article={article} />)}
+	</div>
+
+	<div
+		data-empty-state
+		hidden={articles.length > 0}
+		class="rounded-sm border border-dashed border-paper/15 bg-ink-900/40 px-6 py-14 text-center"
+	>
+		<p class="font-display text-2xl text-paper">{emptyTitle}</p>
+		<p class="mx-auto mt-3 max-w-md text-sm leading-relaxed text-muted">{emptyMessage}</p>
+		<button
+			type="button"
+			data-reset-filters
+			class="mt-6 rounded-sm border border-accent/40 bg-accent/10 px-4 py-2 text-sm font-medium text-accent transition hover:bg-accent/20"
+		>
+			Limpiar filtros
+		</button>
+	</div>
+</div>

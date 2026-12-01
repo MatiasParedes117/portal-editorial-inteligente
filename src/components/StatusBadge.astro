@@ -1,0 +1,25 @@
+---
+import { STATUS_META } from '../lib/relations';
+import type { ArticleStatus } from '../lib/types';
+
+interface Props {
+	status: ArticleStatus;
+}
+
+const { status } = Astro.props;
+const meta = STATUS_META[status];
+const colors: Record<ArticleStatus, string> = {
+	published: 'border-emerald-status/30 bg-emerald-status/10 text-emerald-status',
+	draft: 'border-amber-status/30 bg-amber-status/10 text-amber-status',
+	archived: 'border-slate-status/30 bg-slate-status/10 text-slate-status',
+};
+---
+
+<span
+	class:list={['inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[0.65rem] font-semibold uppercase tracking-[0.14em]', colors[status]]}
+	data-status-badge={status}
+	title={meta.description}
+>
+	<span class="size-1.5 rounded-full bg-current"></span>
+	{meta.label}
+</span>
