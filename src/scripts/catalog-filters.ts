@@ -90,12 +90,19 @@ const init = () => {
 		if (counter) counter.textContent = `${visible} de ${cards.length} ${noun}`;
 		if (empty) empty.hidden = visible !== 0;
 
-		if (historyMode === 'none') return;
+		if (historyMode === 'none') {
+			window.__revealCheck?.();
+			return;
+		}
 
 		const query = buildQuery();
 		const next = query ? `${location.pathname}?${query}` : location.pathname;
-		if (next === `${location.pathname}${location.search}`) return;
+		if (next === `${location.pathname}${location.search}`) {
+			window.__revealCheck?.();
+			return;
+		}
 		history.replaceState(null, '', next);
+		window.__revealCheck?.();
 	};
 
 	const restore = () => {
